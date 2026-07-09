@@ -40,7 +40,7 @@
 <tr>
 <td width="50%">
 
-**[RentEasy](https://github.com/JayeshPatil163/RentEasy)**
+**[RentEasy](https://github.com/JayeshPatil163/Residential-Apartment-Rental-Portal)**
 Full-stack rental platform with JWT auth, deployed on Cloud Run + Firebase.
 `Flask` `PostgreSQL` `SQLAlchemy` `Docker` `Angular`
 
