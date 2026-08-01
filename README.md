@@ -18,9 +18,9 @@
 
 ### 🚀 About Me
 
-- 🎯 Full Stack Developer Intern @ **Townhall.co**, Pune — shipping production features across the stack
+- 🎯 Ex Full Stack Developer Intern @ **Townhall.co**, Pune
 - 🏆 **TCS CodeVita Global Rank 899** (top 0.2% of 500,000+ participants) · 3× national hackathon winner
-- 🌱 Currently contributing to **[Armeria](https://github.com/line/armeria)** (Java/Spring Boot) — working my way from good-first-issues to real bug fixes
+- 🌱 Currently contributing open source — working my way from good-first-issues to real bug fixes
 - 💼 Open to **remote / Pune** Software Engineer roles
 - ⚡ Fun fact: I'd rather fix the root cause than patch the symptom
 
